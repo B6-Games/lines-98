@@ -1,5 +1,7 @@
 # B6 Color Lines 98 — Play Classic Color Lines Puzzle Game Free Online
 
+**Languages:** English · [Русский](github-ru.md) · [Français](github-fr.md) · [中文](github-zh.md) · [Українська](github-uk.md) · [Polski](github-pl.md) · [Deutsch](github-de.md) · [Português](github-pt.md) · [日本語](github-ja.md) · [Italiano](github-it.md) · [हिन्दी](github-hi.md) · [Español](github-es.md) · [한국어](github-ko.md) · [বাংলা](github-bn.md) · [Tiếng Việt](github-vi.md) · [Türkçe](github-tr.md) · [Nederlands](github-nl.md) · [Svenska](github-sv.md) · [Dansk](github-da.md) · [Norsk](github-no.md) · [Suomi](github-fi.md) · [ไทย](github-th.md) · [Bahasa Melayu](github-ms.md) · [Bahasa Indonesia](github-id.md) · [Čeština](github-cs.md) · [Magyar](github-hu.md) · [Ελληνικά](github-el.md) · [עברית](github-he.md) · [Română](github-ro.md) · [Български](github-bg.md) · [Српски](github-sr.md) · [Hrvatski](github-hr.md) · [Slovenčina](github-sk.md) · [Tagalog](github-tl.md) · [मराठी](github-mr.md) · [తెలుగు](github-te.md) · [ਪੰਜਾਬੀ](github-pa.md) · [தமிழ்](github-ta.md) · [العربية](github-ar.md) · [اردو](github-ur.md) · [Basa Jawa](github-jv.md) · [فارسی](github-fa.md) · [ગુજરાતી](github-gu.md) · [Hausa](github-ha.md)
+
 **B6 Color Lines 98** by [B6 Games](https://b6.games/) is a free online version of the classic **Color Lines (Lines 98)** match-ball logic puzzle game. Play instantly in your browser with no download or registration required — on desktop, tablet, or mobile — featuring the iconic **9×9 Classic Lines** board plus **three bonus puzzle modes** (**Rectangles**, **Rings**, and **Blocks**).
 
 ## Play Color Lines 98 Online
@@ -21,23 +23,27 @@ Each turn, **three new balls** chosen from **seven colors** appear on random emp
 
 Switch between four distinct rule sets in [B6 Color Lines 98](https://b6.games/lines/) for endless replayability:
 
-| Mode | Board Size | Figure to Clear | Configurable Minimum |
-| :--- | :---: | :--- | :--- |
-| **Lines (Classic)** | 9×9 | Horizontal, vertical, or diagonal straight line | 5 balls (or 4 / 6 in settings) |
-| **Rectangles** | 7×7 | 2×2 square of matching balls | 4 or 6 balls per turn |
-| **Rings** | 7×7 | Balls arranged at the corners of a 45°-rotated square | 4 to 9 balls |
-| **Blocks** | 9×9 | Connected group of adjacent balls in any shape | 7 balls by default (adjustable) |
+| Mode                | Board Size | Figure to Clear                                       | Configurable Minimum            |
+| :------------------ | :--------: | :---------------------------------------------------- | :------------------------------ |
+| **Lines (Classic)** |    9×9     | Horizontal, vertical, or diagonal straight line       | 5 balls (or 4 / 6 in settings)  |
+| **Rectangles**      |    7×7     | 2×2 square of matching balls                          | 4 or 6 balls per turn           |
+| **Rings**           |    7×7     | Balls arranged at the corners of a 45°-rotated square | 4 to 9 balls                    |
+| **Blocks**          |    9×9     | Connected group of adjacent balls in any shape        | 7 balls by default (adjustable) |
 
 ### 1. Classic Lines (Lines 98)
+
 The original Color Lines experience on a **9×9 grid**. Align **5 or more** matching balls in a horizontal, vertical, or diagonal row to clear them. Prefer a faster or tougher challenge? Adjust the minimum line length to **4** or **6** balls in the game settings.
 
 ### 2. Rectangles
+
 Played on a tighter **7×7 board**, this mode challenges you to form **2×2 squares** of the same color, allowing you to clear **4 or 6 balls** in a single turn.
 
 ### 3. Rings
+
 A spatial twist on a **7×7 board** where you arrange **4 to 9 matching balls** at the corners of a **45-degree rotated square** (diamond pattern).
 
 ### 4. Blocks
+
 Played on a **9×9 grid**, **Blocks** lets you clear adjacent clusters of matching balls in **any connected shape** (minimum **7 balls** by default, customizable in settings).
 
 ---
@@ -77,15 +83,19 @@ Played on a **9×9 grid**, **Blocks** lets you clear adjacent clusters of matchi
 ## Frequently Asked Questions
 
 ### Is B6 Color Lines 98 free to play online?
+
 Yes. You can play classic **Color Lines 98** and all alternate modes (**Lines 4/5/6**, **Rectangles**, **Rings**, and **Blocks**) free in your browser at [https://b6.games/lines/](https://b6.games/lines/) with no download or sign-up required.
 
 ### Can I play Color Lines 98 on mobile?
+
 Yes. The HTML5 web version at [b6.games/lines](https://b6.games/lines/) works smoothly on both desktop and mobile browsers, and native **iOS** and **Android** apps are also available for offline play.
 
 ### Why do three new balls sometimes not appear after my move?
+
 Whenever your move completes a valid line or figure, those balls disappear and you earn a **free turn** without three new balls spawning.
 
 ### How is the score calculated in Color Lines?
+
 Points are calculated with the formula `(n - n_min + 1) × n`, where `n` is the number of balls removed and `n_min` is the minimum required for that mode. For example, in Classic 5-ball Lines, clearing 5 balls awards 5 points, 6 balls awards 12 points, and 7 balls awards 21 points.
 
 ---
@@ -95,3 +105,17 @@ Points are calculated with the formula `(n - n_min + 1) × n`, where `n` is the 
 - **B6 Games Home:** [https://b6.games/](https://b6.games/)
 - **Solitaire Kingdom (18 Free Solitaire Games):** [https://b6.games/solitaire/](https://b6.games/solitaire/)
 - **Sudoku Online:** [https://b6.games/sudoku/](https://b6.games/sudoku/)
+
+---
+
+<!-- GitHub Repository Metadata (for the GitHub "About" sidebar) -->
+<!--
+Short Description (About):
+Play classic Color Lines 98 (Lines) free online in your browser! 4 logic puzzle modes — Classic Lines, Rectangles, Rings, and Blocks — on desktop & mobile at https://b6.games/lines/
+
+Website:
+https://b6.games/lines/
+
+Topics:
+color-lines, lines-98, puzzle-game, logic-game, brain-game, match-5, bubble-lines, html5-game, browser-game, casual-game, board-game, classic-game, b6-games
+-->

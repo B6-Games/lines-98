@@ -1,0 +1,58 @@
+{
+  "name": "@b6games/color-lines",
+  "version": "1.0.1",
+  "description": "B6 Color Lines 98 game engine (Lines, Rectangles, Rings, and Blocks modes, BFS pathfinding, and scoring). Play free online at https://b6.games/lines/",
+  "license": "MIT",
+  "author": "B6 Games <https://b6.games/>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/B6-Games/Lines.git"
+  },
+  "bugs": {
+    "url": "https://github.com/B6-Games/Lines/issues"
+  },
+  "homepage": "https://b6.games/lines/",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist/",
+    "readme.md",
+    "LICENSE",
+    "docs/"
+  ],
+  "scripts": {
+    "test": "node -e \"console.log('ok')\"",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "color-lines",
+    "lines-98",
+    "lines",
+    "puzzle",
+    "puzzle-game",
+    "logic-game",
+    "board-game",
+    "match-5",
+    "bubble-lines",
+    "kulki",
+    "game-engine",
+    "b6-games"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": false
+  }
+}
